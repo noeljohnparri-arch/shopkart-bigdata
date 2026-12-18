@@ -1,0 +1,1 @@
+# ShopKart Big Data Platform
